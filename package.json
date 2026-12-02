@@ -1,0 +1,12 @@
+{
+  "name": "adventofcode2026",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "day1": "node day01/solution_part1.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6"
+  }
+}
